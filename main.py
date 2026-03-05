@@ -11,8 +11,16 @@ Validations:
 - No empty strings
 - Format strings nicely
 - No duplicate names
-'''
 
+checklist -
+1)I can write complex and nested data structures wherever needed to organize, sort, and manipulate data efficiently in my code.
+2)I can write complex functions with varying parameters and call them where needed in different situations.
+3)I can write complex and nested loops wherever possible to make my code more efficient.
+4)I clearly and thoroughly use comments in my code to 
+explain what each part does and why it’s there, and my pseudocode is detailed, well-organized, and effectively outlines the steps needed to solve the 
+problem.
+
+'''
 # Guest list
 guests = []
 
